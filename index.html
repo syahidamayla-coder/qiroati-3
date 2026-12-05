@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#d86b91" />
+  <meta name="description" content="قِرَاءَتِي - مَنْصَّةٌ تَفَاعُلِيَّةٌ لِتَدْرِيبِ مَهَارَةِ الْقِرَاءَةِ بِاللُّغَةِ الْعَرَبِيَّةِ." />
+  <title>قِرَاءَتِي | تَدْرِيبُ مَهَارَةِ الْقِرَاءَةِ</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="الصفحة الرئيسية"><span class="brand-mark">ق</span><span><b>قِرَاءَتِي</b><small>مَهَارَةُ الْقِرَاءَةِ</small></span></a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <button class="nav-link active" data-view="home">الرَّئِيسِيَّةُ</button>
+      <button class="nav-link" data-view="library">النُّصُوصُ</button>
+      <button class="nav-link" data-view="history">سِجِلُّ التَّعَلُّمِ</button>
+    </nav>
+    <button class="mobile-menu" id="mobileMenu" aria-label="فَتْحُ الْقَائِمَةِ">☰</button>
+  </header>
+
+  <main id="app">
+    <section id="homeView" class="view">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">رِحْلَتُكَ مَعَ الْقِرَاءَةِ تَبْدَأُ هُنَا</span>
+          <h1>اِقْرَأْ، اِفْهَمْ، وَتَقَدَّمْ<br><em>مَعَ قِرَاءَتِي</em></h1>
+          <p>مَنْصَّةٌ تَفَاعُلِيَّةٌ تُسَاعِدُكَ عَلَى تَطْوِيرِ مَهَارَةِ الْقِرَاءَةِ وَفَهْمِ النُّصُوصِ الْعَرَبِيَّةِ مِنْ خِلَالِ تَدْرِيبَاتٍ مُتَنَوِّعَةٍ وَمُمْتِعَةٍ.</p>
+          <button class="primary-btn" id="startBtn">اِبْدَأِ التَّدْرِيبَ <span>←</span></button>
+          <div class="hero-note"><span>✦</span> تَعَلَّمْ بِخُطْوَةٍ صَغِيرَةٍ كُلَّ يَوْمٍ</div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="art-circle"><div class="book">كِتَابٌ<br/><span>اقْرَأْ</span></div></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="art-pill">٢٠ نَصًّا قِرَائِيًّا</span></div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-icon">📚</span><strong id="totalTexts">٢٠</strong><span>نَصًّا قِرَائِيًّا</span></article>
+        <article class="stat-card"><span class="stat-icon">✍</span><strong>١٠٠+</strong><span>سُؤَالٍ تَدْرِيبِيٍّ</span></article>
+        <article class="stat-card"><span class="stat-icon">♧</span><strong>٣</strong><span>مُسْتَوَيَاتٍ تَعْلِيمِيَّةٍ</span></article>
+      </div>
+      <section class="section-block"><div class="section-heading"><div><span class="eyebrow">اِخْتَرْ مُسْتَوَاكَ</span><h2>مُسْتَوَيَاتُ التَّعَلُّمِ</h2></div><button class="text-btn" data-go="library">عَرْضُ جَمِيعِ النُّصُوصِ ←</button></div><div class="level-grid" id="levelCards"></div></section>
+      <section class="benefit-strip"><div class="benefit-icon">♡</div><div><h3>لِمَاذَا تَتَدَرَّبُ مَعَ قِرَاءَتِي؟</h3><p>تَوَسَّعْ فِي مُفْرَدَاتِكَ، وَتَعَلَّمْ تَحْدِيدَ الْفِكْرَةِ الرَّئِيسِيَّةِ، وَاسْتَخْرَاجَ الْمَعْلُومَاتِ، وَفَهْمَ مَعَانِي النُّصُوصِ بِثِقَةٍ.</p></div></section>
+    </section>
+
+    <section id="libraryView" class="view hidden">
+      <div class="page-heading"><span class="eyebrow">مَكْتَبَةُ الْقِرَاءَةِ</span><h1>اِخْتَرْ نَصًّا وَابْدَأْ</h1><p>اِخْتَرِ الْمُسْتَوَى الْمُنَاسِبَ لَكَ، ثُمَّ اِنْتَقِلْ إِلَى النَّصِّ وَأَسْئِلَتِهِ.</p></div>
+      <div class="filter-row" id="filters"><button class="filter active" data-level="all">الْكُلُّ</button><button class="filter" data-level="beginner">الْمُبْتَدِئُ</button><button class="filter" data-level="intermediate">الْمُتَوَسِّطُ</button><button class="filter" data-level="advanced">الْمُتَقَدِّمُ</button></div>
+      <div class="passage-grid" id="passageGrid"></div>
+    </section>
+
+    <section id="readerView" class="view hidden">
+      <button class="back-btn" id="backLibrary">→ الْعَوْدَةُ إِلَى النُّصُوصِ</button>
+      <div class="reader-layout">
+        <article class="reading-card">
+          <div class="reading-top"><span class="level-tag" id="readerLevel"></span><span class="reading-number" id="readerNumber"></span></div>
+          <h1 id="readerTitle"></h1>
+          <div class="reading-controls"><label class="toggle-label"><input type="checkbox" id="harakatToggle" checked /> إِظْهَارُ الْحَرَكَاتِ</label><label class="toggle-label"><input type="checkbox" id="vocabToggle" checked /> إِظْهَارُ الْمُفْرَدَاتِ</label></div>
+          <div class="passage-text" id="passageText"></div>
+          <section class="vocab-box" id="vocabBox"><h3>مُفْرَدَاتٌ مُهِمَّةٌ</h3><div id="vocabList" class="vocab-list"></div></section>
+          <button class="primary-btn wide" id="beginQuiz">اِنْتَقِلْ إِلَى الْأَسْئِلَةِ <span>←</span></button>
+        </article>
+        <aside class="reading-aside"><div class="aside-flower">✿</div><h3>نَصِيحَةٌ قِرَائِيَّةٌ</h3><p>اِقْرَأِ النَّصَّ بِهُدُوءٍ، وَحَاوِلْ فَهْمَ الْمَعْنَى الْعَامِّ قَبْلَ التَّرْكِيزِ فِي التَّفَاصِيلِ.</p><div class="aside-rule"></div><span>خُذْ وَقْتَكَ، فَالتَّعَلُّمُ رِحْلَةٌ.</span></aside>
+      </div>
+    </section>
+
+    <section id="quizView" class="view hidden">
+      <button class="back-btn" id="backReader">→ الْعَوْدَةُ إِلَى النَّصِّ</button>
+      <div class="quiz-wrap"><div class="quiz-header"><div><span class="eyebrow">اِخْتَبِرْ فَهْمَكَ</span><h1 id="quizTitle"></h1></div><div class="quiz-progress"><strong id="progressText">١ / ٥</strong><div class="progress-track"><span id="progressBar"></span></div></div></div><div id="questions"></div><div class="quiz-actions"><button class="secondary-btn" id="prevQuestion" disabled>السَّابِقُ</button><button class="primary-btn" id="nextQuestion">التَّالِي <span>←</span></button><button class="primary-btn hidden" id="submitQuiz">تَصْحِيحُ الْإِجَابَاتِ ✓</button></div></div>
+    </section>
+
+    <section id="resultView" class="view hidden">
+      <div class="result-card"><div class="result-badge">✦</div><span class="eyebrow">اِنْتَهَى التَّدْرِيبُ</span><h1>أَحْسَنْتَ! لَقَدْ أَكْمَلْتَ النَّصَّ</h1><div class="score-circle"><strong id="scoreValue">٠</strong><span>مِنْ ١٠٠</span></div><div class="result-stats"><div><strong id="correctCount">٠</strong><span>إِجَابَاتٌ صَحِيحَةٌ</span></div><div><strong id="wrongCount">٠</strong><span>إِجَابَاتٌ خَاطِئَةٌ</span></div><div><strong id="percentValue">٠٪</strong><span>نِسْبَةُ النَّجَاحِ</span></div></div><p id="resultMessage"></p><div class="review-list" id="reviewList"></div><div class="result-actions"><button class="primary-btn" id="retryBtn">إِعَادَةُ التَّدْرِيبِ</button><button class="secondary-btn" id="resultLibrary">نَصٌّ آخَرُ</button></div></div>
+    </section>
+
+    <section id="historyView" class="view hidden">
+      <div class="page-heading"><span class="eyebrow">تَقَدُّمُكَ فِي التَّعَلُّمِ</span><h1>سِجِلُّ التَّعَلُّمِ</h1><p>تَابِعْ نَتَائِجَ تَدْرِيبَاتِكَ السَّابِقَةِ وَاحْتَفِظْ بِإِنْجَازَاتِكَ.</p></div>
+      <div class="history-summary" id="historySummary"></div><div class="history-list" id="historyList"></div>
+    </section>
+  </main>
+  <footer><span>قِرَاءَتِي</span><span>اِقْرَأْ كُلَّ يَوْمٍ، تَتَقَدَّمْ كُلَّ يَوْمٍ ✿</span></footer>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
